@@ -1,5 +1,7 @@
 # Install PostgreSQL on WSL2
 1. Open WSL terminal.
-2. Update Ubuntu packages: sudo apt update.
-3. Install PostgreSQL with: sudo apt install postgresql postgresql-contrib
-4. Confirm: psql --version
+2. Update Ubuntu packages: $sudo apt update.
+3. Install PostgreSQL with: $sudo apt install postgresql postgresql-contrib
+4. Confirm: $psql --version
+5. Login to psql as postgres default user. $sudo -u postgres psql. Provide sudo user password if asked.
+6. ****postgres=#**** ALTER USER postgres WITH PASSWORD 'postgres';

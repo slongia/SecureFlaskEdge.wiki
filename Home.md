@@ -10,6 +10,6 @@ Steps for first check-in
 6. Add app.py in project. write hello world program.
 7. Run python app.oy and open the app in browser.
 8. Add .gitignore and mentioned ignore file and extensions to avoid git check-in.
-9. use git add .
-10. use git commit -m "message"
-11. use git push
+9. Use git add .
+10. Use git commit -m "message"
+11. Use git push

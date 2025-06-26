@@ -7,3 +7,6 @@
 6. ****postgres=#**** ALTER USER postgres WITH PASSWORD 'postgres'; 
 it will return ALTER ROLE
 7. Type \q next to postgres prompt. **postgres=#** \q
+8. Install pgAdmin 4 on Windows 10/11.
+9. Under Servers, right click and select Register->Server.
+10. 

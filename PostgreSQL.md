@@ -9,4 +9,5 @@ it will return ALTER ROLE
 7. Type \q next to postgres prompt. **postgres=#** \q
 8. Install pgAdmin 4 on Windows 10/11.
 9. Under Servers, right click and select Register->Server.
-10. 
+10. Under General -> Name = "WSL2 PostgreSQL".
+11. Under Connection -> Host Name -> 127.0.0.1, Keep all default and password -> postgres. Click save.

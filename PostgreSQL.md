@@ -6,4 +6,4 @@
 5. Login to psql as postgres default user. $sudo -u postgres psql. Provide sudo user password if asked.
 6. ****postgres=#**** ALTER USER postgres WITH PASSWORD 'postgres'; 
 it will return ALTER ROLE
-7. type \q next to postgres prompt. **postgres=#** \q
+7. Type \q next to postgres prompt. **postgres=#** \q
